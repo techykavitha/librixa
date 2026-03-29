@@ -10,8 +10,8 @@ python app.py
 ```
 
 ## Default Logins
-- **Admin**: ID `admin` / Password `admin123`
-- **Student**: Reg No `24BCE1739` / Password `student123`
+- **Admin**: ID `admin` / Password `Librixa@Admin2024`
+- **Student**: Reg No `24BCE1739` / Password `Librixa@2024`
 
 ## Deploy to Render.com (Free Global Link)
 1. Push to GitHub
